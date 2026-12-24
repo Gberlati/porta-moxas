@@ -1,0 +1,110 @@
+{
+  "file": "modelos/Imprimir/09_Brote.stl",
+  "mesh": {
+    "bbox_mm": [
+      90.8,
+      136.3,
+      7.2
+    ],
+    "volume_mm3": 44106.5,
+    "surface_area_mm2": 26322.1,
+    "triangle_count": 1412,
+    "watertight": true,
+    "euler_number": 2,
+    "body_count": 1
+  },
+  "scale": {
+    "bbox_diagonal_mm": 163.9334,
+    "units_suspect": false,
+    "note": "bbox consistent with millimetre units"
+  },
+  "overhangs": {
+    "angle_limit_used_deg": 45.0,
+    "down_facing_area_below_limit_mm2": 0.0,
+    "down_facing_area_below_limit_pct": 0.0,
+    "face_count_below_limit": 0,
+    "down_facing_angle_histogram_mm2": {},
+    "largest_faces_below_limit": []
+  },
+  "wall_thickness": {
+    "samples_valid": 1412,
+    "min_mm": 1.377,
+    "p05_mm": 3.6,
+    "p25_mm": 3.6,
+    "median_mm": 3.6,
+    "max_mm": 136.3,
+    "thinnest_samples": [
+      {
+        "location_xyz": [
+          -16.31,
+          9.65,
+          3.93
+        ],
+        "thickness_mm": 1.377
+      },
+      {
+        "location_xyz": [
+          -44.5,
+          22.72,
+          1.2
+        ],
+        "thickness_mm": 2.0
+      },
+      {
+        "location_xyz": [
+          -44.5,
+          22.72,
+          1.2
+        ],
+        "thickness_mm": 2.0
+      },
+      {
+        "location_xyz": [
+          -44.5,
+          22.72,
+          1.2
+        ],
+        "thickness_mm": 2.0
+      },
+      {
+        "location_xyz": [
+          -44.5,
+          22.72,
+          1.2
+        ],
+        "thickness_mm": 2.0
+      },
+      {
+        "location_xyz": [
+          -44.5,
+          22.72,
+          1.2
+        ],
+        "thickness_mm": 2.0
+      },
+      {
+        "location_xyz": [
+          -44.5,
+          22.72,
+          1.2
+        ],
+        "thickness_mm": 2.0
+      },
+      {
+        "location_xyz": [
+          -44.5,
+          22.72,
+          1.2
+        ],
+        "thickness_mm": 2.0
+      }
+    ]
+  },
+  "support_volume": {
+    "angle_limit_used_deg": 45.0,
+    "estimated_support_volume_mm3": 0.0,
+    "part_volume_mm3": 44106.5,
+    "support_to_part_ratio_pct": 0.0,
+    "method": "prism from face centroid to build plate; coarse upper-bound estimate"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "01_Caja": {
+    "solidos": 1,
+    "volumen_mm3": 155626.57,
+    "mm": [
+      219.6,
+      154.0,
+      41.0
+    ],
+    "reimportado": true
+  },
+  "02_Cajon": {
+    "solidos": 1,
+    "volumen_mm3": 150419.03,
+    "mm": [
+      211.4,
+      150.4,
+      37.4
+    ],
+    "reimportado": true
+  },
+  "03_Loto": {
+    "solidos": 1,
+    "volumen_mm3": 7433.4,
+    "mm": [
+      30.0,
+      30.0,
+      17.8
+    ],
+    "reimportado": true
+  },
+  "04_Dragon": {
+    "solidos": 1,
+    "volumen_mm3": 134377.34,
+    "mm": [
+      215.4,
+      149.8,
+      4.8
+    ],
+    "reimportado": true
+  },
+  "05_Taller": {
+    "solidos": 1,
+    "volumen_mm3": 299211.99,
+    "mm": [
+      219.6,
+      154.0,
+      82.8
+    ],
+    "reimportado": true
+  },
+  "06_Molde_x2": {
+    "solidos": 1,
+    "volumen_mm3": 150840.8,
+    "mm": [
+      206.02,
+      66.02,
+      21.423
+    ],
+    "reimportado": true
+  },
+  "07_Bote_x2": {
+    "solidos": 1,
+    "volumen_mm3": 130679.13,
+    "mm": [
+      96.0,
+      139.6,
+      55.0
+    ],
+    "reimportado": true
+  },
+  "08_Dunas": {
+    "solidos": 1,
+    "volumen_mm3": 44096.16,
+    "mm": [
+      90.8,
+      136.3,
+      7.2
+    ],
+    "reimportado": true
+  },
+  "09_Brote": {
+    "solidos": 1,
+    "volumen_mm3": 44106.49,
+    "mm": [
+      90.8,
+      136.3,
+      7.2
+    ],
+    "reimportado": true
+  },
+  "ajuste": {
+    "largo": 206.6,
+    "canal": 34.45,
+    "altura_interior": 35.0,
+    "holgura_lateral": 0.5,
+    "holgura_superior": 1,
+    "diametros_probados": [
+      18,
+      25,
+      30,
+      32
+    ],
+    "aperturas_mm": [
+      0,
+      30,
+      75,
+      120,
+      152
+    ],
+    "moldes": [
+      18,
+      30
+    ],
+    "carrera_corredera": [
+      0,
+      45,
+      100,
+      141
+    ],
+    "holgura_vertical": 1.6,
+    "volumen_interior_bote_ml": 500.5
+  },
+  "Taller_del_dragon": {
+    "solidos": 11,
+    "volumen_mm3": 1398310.82,
+    "mm": [
+      219.6,
+      171.8,
+      126.6
+    ],
+    "reimportado": true
+  }
+}

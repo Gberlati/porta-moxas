@@ -1,0 +1,354 @@
+[
+  {
+    "placa": "01_Loto",
+    "sha256": "6d1540bc8441f4ef040ba6b0e820365487deda68ffaac1dcda4d9daf0a1d920b",
+    "g_marron": 6.08,
+    "g_amarillo": 0.31,
+    "segundos": 1295,
+    "capas": 89,
+    "secuencia_z_mm_cabezal": [
+      [
+        0,
+        "T0"
+      ],
+      [
+        17.2,
+        "T1"
+      ]
+    ],
+    "movimientos": {
+      "extrusion_moves": 48362,
+      "lines": 62276,
+      "movement_commands": 55525,
+      "non_comment_lines": 56924,
+      "temperature_commands": 8
+    },
+    "avisos": [
+      "Unknown or unsupported commands were left unchanged: SET_PRESSURE_ADVANCE line 657, SET_VELOCITY_LIMIT line 669."
+    ],
+    "errores": []
+  },
+  {
+    "placa": "02_Brote",
+    "sha256": "38162a3b6a71fd009b33b257ce6f0a852b6c6a884dd5f6111886d476a03b6f87",
+    "g_marron": 151.55,
+    "g_amarillo": 1.35,
+    "segundos": 18181,
+    "capas": 275,
+    "secuencia_z_mm_cabezal": [
+      [
+        0,
+        "T0"
+      ],
+      [
+        3.8,
+        "T1"
+      ],
+      [
+        4.0,
+        "T0"
+      ],
+      [
+        4.2,
+        "T1"
+      ],
+      [
+        4.4,
+        "T0"
+      ],
+      [
+        4.6,
+        "T1"
+      ],
+      [
+        4.8,
+        "T0"
+      ],
+      [
+        5.0,
+        "T1"
+      ],
+      [
+        5.2,
+        "T0"
+      ],
+      [
+        5.4,
+        "T1"
+      ],
+      [
+        5.6,
+        "T0"
+      ],
+      [
+        5.8,
+        "T1"
+      ],
+      [
+        6.0,
+        "T0"
+      ],
+      [
+        6.2,
+        "T1"
+      ],
+      [
+        6.4,
+        "T0"
+      ],
+      [
+        6.6,
+        "T1"
+      ],
+      [
+        6.8,
+        "T0"
+      ],
+      [
+        7.0,
+        "T1"
+      ],
+      [
+        7.2,
+        "T0"
+      ]
+    ],
+    "movimientos": {
+      "extrusion_moves": 303400,
+      "lines": 345064,
+      "movement_commands": 326983,
+      "non_comment_lines": 334376,
+      "temperature_commands": 59
+    },
+    "avisos": [
+      "Unknown or unsupported commands were left unchanged: SET_PRESSURE_ADVANCE line 664, SET_VELOCITY_LIMIT line 676."
+    ],
+    "errores": []
+  },
+  {
+    "placa": "03_Dunas",
+    "sha256": "de35ca19ae8223914cb324f109f1cdd8c6603c86a92645cc17b762ed53b4e03c",
+    "g_marron": 1.33,
+    "g_amarillo": 151.56,
+    "segundos": 18158,
+    "capas": 275,
+    "secuencia_z_mm_cabezal": [
+      [
+        0,
+        "T1"
+      ],
+      [
+        3.8,
+        "T0"
+      ],
+      [
+        4.0,
+        "T1"
+      ],
+      [
+        4.2,
+        "T0"
+      ],
+      [
+        4.4,
+        "T1"
+      ],
+      [
+        4.6,
+        "T0"
+      ],
+      [
+        4.8,
+        "T1"
+      ],
+      [
+        5.0,
+        "T0"
+      ],
+      [
+        5.2,
+        "T1"
+      ],
+      [
+        5.4,
+        "T0"
+      ],
+      [
+        5.6,
+        "T1"
+      ],
+      [
+        5.8,
+        "T0"
+      ],
+      [
+        6.0,
+        "T1"
+      ],
+      [
+        6.2,
+        "T0"
+      ],
+      [
+        6.4,
+        "T1"
+      ],
+      [
+        6.6,
+        "T0"
+      ],
+      [
+        6.8,
+        "T1"
+      ],
+      [
+        7.0,
+        "T0"
+      ],
+      [
+        7.2,
+        "T1"
+      ]
+    ],
+    "movimientos": {
+      "extrusion_moves": 301898,
+      "lines": 343572,
+      "movement_commands": 325464,
+      "non_comment_lines": 332887,
+      "temperature_commands": 59
+    },
+    "avisos": [
+      "Unknown or unsupported commands were left unchanged: SET_PRESSURE_ADVANCE line 664, SET_VELOCITY_LIMIT line 676."
+    ],
+    "errores": []
+  },
+  {
+    "placa": "04_Moldes",
+    "sha256": "dfaa4ceb9df44a157b084b729799d045e5239ca4015e5f4f21ea0464a5c2e402",
+    "g_marron": 0.0,
+    "g_amarillo": 156.56,
+    "segundos": 19110,
+    "capas": 107,
+    "secuencia_z_mm_cabezal": [
+      [
+        0,
+        "T1"
+      ]
+    ],
+    "movimientos": {
+      "extrusion_moves": 680764,
+      "lines": 750495,
+      "movement_commands": 714550,
+      "non_comment_lines": 732392,
+      "temperature_commands": 5
+    },
+    "avisos": [
+      "Unknown or unsupported commands were left unchanged: SET_PRESSURE_ADVANCE line 656, SET_VELOCITY_LIMIT line 668."
+    ],
+    "errores": []
+  },
+  {
+    "placa": "05_Cajon",
+    "sha256": "d92e8db4c622075e544788f370dfc3dc03280086d8de9e674456659053dc9a81",
+    "g_marron": 163.82,
+    "g_amarillo": 0.0,
+    "segundos": 19319,
+    "capas": 187,
+    "secuencia_z_mm_cabezal": [
+      [
+        0,
+        "T0"
+      ]
+    ],
+    "movimientos": {
+      "extrusion_moves": 287329,
+      "lines": 335712,
+      "movement_commands": 309460,
+      "non_comment_lines": 316104,
+      "temperature_commands": 4
+    },
+    "avisos": [
+      "Unknown or unsupported commands were left unchanged: SET_PRESSURE_ADVANCE line 647, SET_VELOCITY_LIMIT line 660."
+    ],
+    "errores": []
+  },
+  {
+    "placa": "06_Caja",
+    "sha256": "14b4d1d6faa6b5c608257610b63a113354f34e8817a18090653c571b41dd28f5",
+    "g_marron": 158.16,
+    "g_amarillo": 0.0,
+    "segundos": 18757,
+    "capas": 205,
+    "secuencia_z_mm_cabezal": [
+      [
+        0,
+        "T0"
+      ]
+    ],
+    "movimientos": {
+      "extrusion_moves": 467942,
+      "lines": 499319,
+      "movement_commands": 486464,
+      "non_comment_lines": 491472,
+      "temperature_commands": 4
+    },
+    "avisos": [
+      "Unknown or unsupported commands were left unchanged: SET_PRESSURE_ADVANCE line 647, SET_VELOCITY_LIMIT line 660."
+    ],
+    "errores": []
+  },
+  {
+    "placa": "07_Taller",
+    "sha256": "f5335c76f70bf13e34ad86c635e41a4886396ee8df1c477c888be7cf70ef26b9",
+    "g_marron": 272.91,
+    "g_amarillo": 0.0,
+    "segundos": 34217,
+    "capas": 414,
+    "secuencia_z_mm_cabezal": [
+      [
+        0,
+        "T0"
+      ]
+    ],
+    "movimientos": {
+      "extrusion_moves": 945808,
+      "lines": 1020406,
+      "movement_commands": 990798,
+      "non_comment_lines": 1001053,
+      "temperature_commands": 4
+    },
+    "avisos": [
+      "Unknown or unsupported commands were left unchanged: SET_PRESSURE_ADVANCE line 647, SET_VELOCITY_LIMIT line 660."
+    ],
+    "errores": []
+  },
+  {
+    "placa": "08_Dragon",
+    "sha256": "809a29259707dbfea987134d2f2ee5d6b4fe3a81a7cb59f0f5ae1b7e1b263ce8",
+    "g_marron": 94.06,
+    "g_amarillo": 7.23,
+    "segundos": 12504,
+    "capas": 24,
+    "secuencia_z_mm_cabezal": [
+      [
+        0,
+        "T0"
+      ],
+      [
+        4.2,
+        "T1"
+      ]
+    ],
+    "movimientos": {
+      "extrusion_moves": 285467,
+      "lines": 409618,
+      "movement_commands": 344565,
+      "non_comment_lines": 374321,
+      "temperature_commands": 8
+    },
+    "avisos": [
+      "Unknown or unsupported commands were left unchanged: SET_PRESSURE_ADVANCE line 657, SET_VELOCITY_LIMIT line 669."
+    ],
+    "errores": []
+  }
+]

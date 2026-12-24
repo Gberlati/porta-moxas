@@ -1,0 +1,112 @@
+{
+  "file": "modelos/Imprimir/06_Molde_x2.stl",
+  "mesh": {
+    "bbox_mm": [
+      206.0,
+      66.0,
+      21.4
+    ],
+    "volume_mm3": 150898.6,
+    "surface_area_mm2": 41884.1,
+    "triangle_count": 3076,
+    "watertight": true,
+    "euler_number": 2,
+    "body_count": 1
+  },
+  "scale": {
+    "bbox_diagonal_mm": 217.3706,
+    "units_suspect": false,
+    "note": "bbox consistent with millimetre units"
+  },
+  "overhangs": {
+    "angle_limit_used_deg": 45.0,
+    "down_facing_area_below_limit_mm2": 0.0,
+    "down_facing_area_below_limit_pct": 0.0,
+    "face_count_below_limit": 0,
+    "down_facing_angle_histogram_mm2": {
+      "50-60deg": 444.01
+    },
+    "largest_faces_below_limit": []
+  },
+  "wall_thickness": {
+    "samples_valid": 3076,
+    "min_mm": 1.364,
+    "p05_mm": 3.42,
+    "p25_mm": 5.898,
+    "median_mm": 10.507,
+    "max_mm": 206.0,
+    "thinnest_samples": [
+      {
+        "location_xyz": [
+          -86.19,
+          -4.66,
+          16.0
+        ],
+        "thickness_mm": 1.364
+      },
+      {
+        "location_xyz": [
+          49.8,
+          27.9,
+          18.13
+        ],
+        "thickness_mm": 1.408
+      },
+      {
+        "location_xyz": [
+          -79.73,
+          -9.83,
+          16.0
+        ],
+        "thickness_mm": 1.515
+      },
+      {
+        "location_xyz": [
+          40.17,
+          30.75,
+          17.87
+        ],
+        "thickness_mm": 2.25
+      },
+      {
+        "location_xyz": [
+          34.33,
+          11.65,
+          3.41
+        ],
+        "thickness_mm": 3.406
+      },
+      {
+        "location_xyz": [
+          34.33,
+          11.65,
+          3.41
+        ],
+        "thickness_mm": 3.406
+      },
+      {
+        "location_xyz": [
+          34.33,
+          11.65,
+          3.41
+        ],
+        "thickness_mm": 3.406
+      },
+      {
+        "location_xyz": [
+          34.33,
+          11.65,
+          3.41
+        ],
+        "thickness_mm": 3.406
+      }
+    ]
+  },
+  "support_volume": {
+    "angle_limit_used_deg": 45.0,
+    "estimated_support_volume_mm3": 0.0,
+    "part_volume_mm3": 150898.6,
+    "support_to_part_ratio_pct": 0.0,
+    "method": "prism from face centroid to build plate; coarse upper-bound estimate"
+  }
+}

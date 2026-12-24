@@ -1,0 +1,83 @@
+EL TALLER DEL DRAGÓN   /   PLA MARRÓN Y AMARILLO
+Flashforge Creator 5   ·   Boquillas de 0,4 mm   ·   Flash Studio 1.7.6
+
+1. Cargá PLA marrón en T0 (primer cabezal) y PLA amarillo en T1
+   (segundo cabezal). Verificá que los dos sean de 1,75 mm y que
+   sus temperaturas recomendadas admitan el perfil de abajo.
+
+2. Abrí 01_Loto.3mf como proyecto en Flash Studio y conservá los
+   ajustes del proyecto. Comprobá la máquina, la placa PEI texturizada
+   y la asignación de los cabezales antes de laminar. Dejá las piezas
+   en su orientación y al 100 %. No hace falta pintar ni agregar pausas.
+
+3. Laminá la placa y revisá la vista previa por filamento.
+   La flor amarilla empieza en la capa 86, a Z 17,2 mm.
+   El rectángulo pequeño al fondo es la torre de purga. Descartalo.
+   Hacé esta prueba de 6,4 g y revisá la unión entre los colores.
+   El loto es el tirador definitivo del cajón.
+
+4. Seguí con 02_Brote. Cuando se enfríe, retiralo y probá la tapa
+   fuera del cofre. Si roza, revisá las rebabas y la primera capa
+   antes de imprimir 03_Dunas. Comprobá el asiento de la primera
+   capa en las piezas anchas, sobre todo en las esquinas.
+
+5. Imprimí una sola vez cada una de las ocho placas. El archivo
+   Placas.png muestra las trayectorias en vista superior. Las tapas
+   de los botes alternan los cabezales mientras se imprimen sus
+   relieves y las paredes del bote. Es normal que haya varios cambios.
+
+   01  Loto       Tirador marrón con flor amarilla
+   02  Brote      Bote y tapa marrones con rama amarilla
+   03  Dunas      Bote y tapa amarillos con ondas marrones
+   04  Moldes     Dos mitades amarillas
+   05  Cajón      Cuatro canales para moxas
+   06  Caja       Estructura inferior
+   07  Taller     Módulo superior para los botes
+   08  Dragón     Tabla reversible con relieve amarillo
+
+PERFIL Y CONSUMO
+Generic PLA @FF C5 en ambos cabezales. Primera capa a 220 °C, resto
+a 210 °C y cama a 65 °C. Altura de capa de 0,20 mm desde el inicio.
+Tres perímetros, cinco capas de piso y techo, 15 % de relleno giroide.
+Sin soportes ni borde adicional. Si cambiás de placa, material, máquina
+o boquilla, ajustá el perfil y volvé a laminar.
+
+Estimación de Flash Studio para las ocho placas, con las torres incluidas
+   Marrón      848 g     Prevé 935 g con margen.
+   Amarillo    317 g     Prevé 350 g con margen.
+   Tiempo      39 h 19 min de impresión, más el recambio de placas.
+
+ARMADO
+Probá el cajón en la caja y retiralo. Las estrías van al frente.
+Pegá el piso del Taller sobre los tres cantos de la Caja, alineando
+el exterior. Centrá el tirador en el frente del cajón con la flor
+derecha y su centro a 18,7 mm de la base. Usá adhesivo apto para PLA.
+Dejá curar antes de volver a colocar el cajón. El cajón sale completo.
+
+Deslizá las tapas con el lado ancho del perfil hacia abajo y el tirador
+hacia vos. Dunas va a la izquierda y Brote a la derecha. Retirá los
+botes del cofre para abrirlos. Los dos moldes descansan sobre los
+bordes de los botes, uno delante del otro, con las canaletas hacia arriba.
+La tabla del dragón apoya suelta. La cara lisa es para trabajar en frío.
+
+USO EN FRÍO
+Las once piezas son para guardar y preparar material completamente
+frío. Arena limpia y seca en una bolsita cerrada. Las tapas no sellan.
+Nunca apoyes ni apagues moxas encendidas en el PLA, ni siquiera con arena.
+Para brasas, usá un soporte y un apagador de cerámica aptos para moxa,
+separados del cofre.
+
+VERIFICACIÓN
+Los ocho 3MF se leyeron y laminaron en Flash Studio 1.7.6 por línea
+de comandos. Se comprobaron las mallas, los límites de movimiento y la
+asignación de color de las trayectorias. El validador genérico no interpreta
+SET_PRESSURE_ADVANCE ni SET_VELOCITY_LIMIT. Se conservaron tal como los
+generó el laminador. Falta la prueba física de encastres y adhesión.
+
+ARCHIVOS YA LAMINADOS
+El ZIP opcional de G-code corresponde exactamente a la configuración
+indicada arriba. Usalo solo si coincide con tu impresora, cabezales,
+rollos y placa. Revisá la vista previa en Flash Studio. El código de
+fin del perfil de la Creator 5 no incluye órdenes explícitas de apagado
+de los calentadores. Verificá el enfriamiento al terminar. Si hay dudas
+sobre el perfil, usá los 3MF y laminá con tus ajustes comprobados.

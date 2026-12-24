@@ -1,0 +1,29 @@
+{
+  "Nube": {
+    "solidos": 1,
+    "volumen_mm3": 240114.07,
+    "mm": [
+      236.0,
+      112.0,
+      38.0
+    ],
+    "reimportado": true
+  },
+  "Luna": {
+    "solidos": 1,
+    "volumen_mm3": 165184.74,
+    "mm": [
+      88.0,
+      88.0,
+      76.0
+    ],
+    "reimportado": true
+  },
+  "capacidad_hasta_60_mm_ml": 147.8,
+  "diametros_probados": [
+    18,
+    25,
+    30,
+    32
+  ]
+}

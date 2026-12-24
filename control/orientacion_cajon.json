@@ -1,0 +1,50 @@
+{
+  "file": "modelos/Imprimir/02_Cajon.stl",
+  "scale": {
+    "bbox_diagonal_mm": 262.1238,
+    "units_suspect": false,
+    "note": "bbox consistent with millimetre units"
+  },
+  "orientations": {
+    "angle_limit_used_deg": 45.0,
+    "pct_denominator": "total surface area",
+    "candidates": [
+      {
+        "orientation": "current_plus_z",
+        "support_area_mm2": 0.0,
+        "support_area_pct": 0.0,
+        "build_height_mm": 37.4
+      },
+      {
+        "orientation": "flip_180_x",
+        "support_area_mm2": 29527.85,
+        "support_area_pct": 24.8,
+        "build_height_mm": 37.4
+      },
+      {
+        "orientation": "rot_plus_90_x",
+        "support_area_mm2": 13606.34,
+        "support_area_pct": 11.4,
+        "build_height_mm": 150.4
+      },
+      {
+        "orientation": "rot_minus_90_x",
+        "support_area_mm2": 9394.83,
+        "support_area_pct": 7.9,
+        "build_height_mm": 150.4
+      },
+      {
+        "orientation": "rot_plus_90_y",
+        "support_area_mm2": 5456.84,
+        "support_area_pct": 4.6,
+        "build_height_mm": 211.4
+      },
+      {
+        "orientation": "rot_minus_90_y",
+        "support_area_mm2": 5473.53,
+        "support_area_pct": 4.6,
+        "build_height_mm": 211.4
+      }
+    ]
+  }
+}
